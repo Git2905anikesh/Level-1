@@ -1,0 +1,18 @@
+Html hai kya - website par jobhi dikh raha hai content wo sab html hai.
+About tags -jab bhi tumhe less than and greter than ka tag mile ek sath wo tag hota hai 
+example:
+        <apple></apple> - apple tag
+        <haraamjaada></haraamjaada> - haraamjaada tag
+
+ All the suggestions in vs code is came due a extension which called as "EMEET"
+
+ WE Have to learn only some imp. tag in html like . 
+    h1-h6; p, b, i, sup, sub, ol, ul, li
+    img a attributes
+    from inputs
+    div id class
+
+
+* H1 to H6 gives heading
+* <p></p> paragraph tag
+
