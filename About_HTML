@@ -11,8 +11,24 @@ example:
     img a attributes
     from inputs
     div id class
-
+ 
 
 * H1 to H6 gives heading
 * <p></p> paragraph tag
+* bold, italic , underline etc 
+* <sup></sup> -----> to make power
+* <sub></sub> -----> to move down
+* <ol>
+    <li> order list</li>
+</ol>
+* <ul>
+    <li> unorder list</li>
+</ul>
+* <img src="image ka address" alt="jo image n show hone pr dikhe">
+* <a href="link address">site name </a> 
+*  <form></form>
+* <div>  </div> -----> ik box structure jo ki width rakhta hai par height nhi or it is a reactangular shape which do not  have height 
+   -- Uses -> jb  bhi reactangular shape banana ho or ik se jyada element  ko  ik sath rakhna ho
+* id -  unique name 
+* class -  can be repeat  
 
